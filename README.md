@@ -7,7 +7,7 @@
 
 <img src="assets/v3/areas.png" width="100%" alt="Áreas: saúde pública, governo, agro, educação, segurança, automação e IA" />
 
-<a href="https://github.com/ymedeiros228/sigaps"><img src="assets/v3/card-sigaps.png" width="49%" alt="SIGAPS: mapa das microáreas da Atenção Primária, entregue sob contrato à Prefeitura de Passagem Franca (MA)" /></a>
+<a href="https://github.com/ymedeiros228/sigaps"><img src="assets/v3/card-sigaps.png" width="49%" alt="SIGAPS: mapa das microáreas da Atenção Primária, em uso em Passagem Franca (MA)" /></a>
 <a href="https://github.com/ymedeiros228/agronexus"><img src="assets/v3/card-agronexus.png" width="49%" alt="AgroNexus: app de campo para agrônomos que funciona sem internet" /></a>
 <a href="https://github.com/ymedeiros228/mathhub-vitrine"><img src="assets/v3/card-mathhub-2.png" width="49%" alt="MathHub: plataforma de cursos com assinatura, simulados e áreas de aluno, professor e admin" /></a>
 <a href="https://github.com/ymedeiros228/portal-prefeituras-vitrine"><img src="assets/v3/card-portal.png" width="49%" alt="Portal Prefeituras: site e portal da transparência no padrão PNTP" /></a>
